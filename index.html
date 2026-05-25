@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Horizon Employment Agency connects East African healthcare and agriculture professionals with verified employment opportunities in Switzerland."
+    />
+    <title>Horizon Employment Agency</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Horizon Employment Agency home">
+        <span class="brand-mark">H</span>
+        <span>
+          <strong>Horizon</strong>
+          <small>Employment Agency</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#jobs">Jobs</a>
+        <a href="#application">Apply</a>
+        <a href="#employers">Employers</a>
+        <a href="#support">Relocation</a>
+        <a href="#offices">Offices</a>
+      </nav>
+      <div class="header-actions">
+        <select id="languageSelect" aria-label="Language">
+          <option value="en">English</option>
+          <option value="sw">Swahili</option>
+          <option value="fr">French</option>
+        </select>
+        <a class="button primary" href="#application">Apply</a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-media" role="img" aria-label="Healthcare and agriculture workers preparing for employment in Switzerland"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">East Africa to Switzerland recruitment</p>
+          <h1 data-i18n="heroTitle">Horizon Employment Agency</h1>
+          <p data-i18n="heroText">
+            Professional placement for healthcare and agriculture talent from Tanzania, Uganda, Malawi, Rwanda, Zambia, Zimbabwe, and Kenya.
+          </p>
+          <div class="hero-actions">
+            <button class="button primary sector-action" type="button" data-sector="healthcare">Healthcare Pathway</button>
+            <button class="button secondary sector-action" type="button" data-sector="agriculture">Agriculture Pathway</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Agency highlights">
+        <div><strong>7</strong><span>Service countries</span></div>
+        <div><strong>2</strong><span>Priority sectors</span></div>
+        <div><strong>5</strong><span>Application stages</span></div>
+        <div><strong>9</strong><span>Swiss target regions</span></div>
+      </section>
+
+      <section class="section pathway-section" aria-label="Choose employment pathway">
+        <div class="section-heading">
+          <p class="eyebrow">Choose your pathway</p>
+          <h2>Two professional portals in one agency platform</h2>
+        </div>
+        <div class="pathway-grid">
+          <button class="pathway-card healthcare-path active" type="button" data-sector="healthcare">
+            <span>Healthcare</span>
+            <strong>Hospitals, clinics, pharmacies, laboratories, imaging, rehabilitation, and caregiving.</strong>
+          </button>
+          <button class="pathway-card agriculture-path" type="button" data-sector="agriculture">
+            <span>Agriculture</span>
+            <strong>Crop production, dairy farms, machinery operation, livestock, horticulture, and agribusiness.</strong>
+          </button>
+        </div>
+      </section>
+
+      <section class="section intro-grid">
+        <div>
+          <p class="eyebrow">Agency focus</p>
+          <h2>Verified pathways for qualified professionals</h2>
+          <p>
+            Horizon Employment Agency prepares qualified workers for Swiss hospitals, clinics, agricultural companies, dairy farms, crop production farms, and agribusiness organizations. Every application path includes documentation review, employer matching, interview coordination, and relocation guidance.
+          </p>
+        </div>
+        <div class="story-list" aria-label="Success stories">
+          <article>
+            <span>Nursing</span>
+            <h3>Registered nurse matched to a Swiss hospital network</h3>
+            <p>Clinical documents, license records, and interview preparation were coordinated before employer review.</p>
+          </article>
+          <article>
+            <span>Agriculture</span>
+            <h3>Machinery operator prepared for seasonal farm placement</h3>
+            <p>Driving credentials, machine operation records, and safety readiness were verified before shortlisting.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section countries">
+        <div class="section-heading">
+          <p class="eyebrow">Countries served</p>
+          <h2>Recruitment offices across East and Southern Africa</h2>
+        </div>
+        <div class="country-row" id="countryRow"></div>
+      </section>
+
+      <section class="section job-section" id="jobs">
+        <div class="section-heading">
+          <p class="eyebrow">Featured opportunities</p>
+          <h2>Healthcare and agriculture jobs portal</h2>
+        </div>
+        <div class="job-controls" aria-label="Job filters">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="healthcare">Healthcare</button>
+          <button class="chip green" data-filter="agriculture">Agriculture</button>
+        </div>
+        <div class="job-layout">
+          <aside class="category-panel">
+            <h3>Healthcare Categories</h3>
+            <ul>
+              <li>Nursing</li>
+              <li>Pharmacy</li>
+              <li>Laboratory</li>
+              <li>Radiology</li>
+              <li>Physiotherapy</li>
+              <li>Caregiving</li>
+            </ul>
+            <h3>Agriculture Categories</h3>
+            <ul>
+              <li>Crop Farming</li>
+              <li>Dairy Farming</li>
+              <li>Machinery Operation</li>
+              <li>Agribusiness</li>
+              <li>Horticulture</li>
+              <li>Livestock Management</li>
+            </ul>
+          </aside>
+          <div class="job-grid" id="jobGrid"></div>
+        </div>
+      </section>
+
+      <section class="section split-band">
+        <div>
+          <p class="eyebrow">Why choose Horizon</p>
+          <h2>Built for regulated recruitment</h2>
+          <div class="feature-grid">
+            <article>
+              <h3>Document verification</h3>
+              <p>Academic records, licenses, passports, and work references are organized before employer submission.</p>
+            </article>
+            <article>
+              <h3>Employer matching</h3>
+              <p>Applicants are filtered by country, category, language readiness, licenses, and role requirements.</p>
+            </article>
+            <article>
+              <h3>Relocation support</h3>
+              <p>Work permit guidance, visa processing, language preparation, travel planning, and arrival readiness.</p>
+            </article>
+            <article>
+              <h3>Sector assessment</h3>
+              <p>Healthcare equivalency checks and agriculture machinery assessments support stronger selection.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section application-section" id="application">
+        <div class="section-heading">
+          <p class="eyebrow">Application portal</p>
+          <h2>5-step professional application process</h2>
+        </div>
+        <div class="application-shell">
+          <ol class="steps" id="steps"></ol>
+          <form id="applicationForm" class="application-form">
+            <div id="formStage"></div>
+            <div class="form-actions">
+              <button class="button secondary" type="button" id="prevStep">Back</button>
+              <button class="button primary" type="button" id="nextStep">Next</button>
+            </div>
+          </form>
+          <aside class="summary-panel">
+            <h3>Application Summary</h3>
+            <div id="applicationSummary"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="employers">
+        <div class="section-heading">
+          <p class="eyebrow">Employer partnerships</p>
+          <h2>Swiss healthcare institutions and agriculture regions</h2>
+        </div>
+        <div class="partner-layout">
+          <div class="partner-photo healthcare-photo"></div>
+          <div class="partner-list">
+            <h3>Healthcare Institutions</h3>
+            <ul>
+              <li>Universitätsspital Zürich</li>
+              <li>Les Hôpitaux Universitaires de Genève (HUG)</li>
+              <li>Centre Hospitalier Universitaire Vaudois</li>
+              <li>Universitätsspital Basel</li>
+              <li>Klinik Hirslanden Zürich</li>
+            </ul>
+          </div>
+          <div class="partner-photo agriculture-photo"></div>
+          <div class="partner-list green-list">
+            <h3>Agriculture Regions</h3>
+            <ul>
+              <li>Aargau</li>
+              <li>Thurgau</li>
+              <li>Valais</li>
+              <li>Graubünden</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section support-section" id="support">
+        <div>
+          <p class="eyebrow">Visa and relocation support</p>
+          <h2>Preparation from shortlist to arrival</h2>
+          <p>
+            Candidates receive structured guidance for work permits, visa processing, language preparation, travel assistance, accommodation readiness, and employer onboarding documentation.
+          </p>
+        </div>
+        <div class="support-grid">
+          <article><strong>01</strong><span>License verification</span></article>
+          <article><strong>02</strong><span>Language adaptation</span></article>
+          <article><strong>03</strong><span>Swiss equivalency checks</span></article>
+          <article><strong>04</strong><span>Machinery and safety assessment</span></article>
+          <article><strong>05</strong><span>Seasonal work permit guidance</span></article>
+          <article><strong>06</strong><span>Physical fitness evaluation</span></article>
+        </div>
+      </section>
+
+      <section class="section dashboard-section">
+        <div class="section-heading">
+          <p class="eyebrow">Dashboards</p>
+          <h2>Applicant and admin workflow preview</h2>
+        </div>
+        <div class="dashboard-grid">
+          <article class="dashboard">
+            <h3>User Dashboard</h3>
+            <div class="status-bar"><span style="width: 68%"></span></div>
+            <ul>
+              <li>Track application status</li>
+              <li>Upload updated documents</li>
+              <li>Interview scheduling</li>
+              <li>Notifications</li>
+            </ul>
+          </article>
+          <article class="dashboard admin">
+            <h3>Admin Dashboard</h3>
+            <div class="mini-table">
+              <span>Country</span><span>Category</span><span>Status</span>
+              <strong>Kenya</strong><strong>Nursing</strong><em>Verified</em>
+              <strong>Uganda</strong><strong>Dairy</strong><em>Interview</em>
+              <strong>Tanzania</strong><strong>Machinery</strong><em>Review</em>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section offices" id="offices">
+        <div class="section-heading">
+          <p class="eyebrow">Contact and office locations</p>
+          <h2>Interactive East African branch directory</h2>
+        </div>
+        <div class="office-layout">
+          <div class="office-list" id="officeList"></div>
+          <div class="office-detail" id="officeDetail"></div>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="section-heading">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Candidate confidence, employer clarity</h2>
+        </div>
+        <div class="testimonial-grid">
+          <blockquote>
+            “The process helped me organize my nursing license, references, and interview documents before employer review.”
+            <cite>Healthcare applicant, Rwanda</cite>
+          </blockquote>
+          <blockquote>
+            “The machinery checklist made it clear what proof I needed for tractor and harvester operation.”
+            <cite>Agriculture applicant, Zambia</cite>
+          </blockquote>
+          <blockquote>
+            “Shortlisting was easier because the applicant files were complete and categorized by role readiness.”
+            <cite>Swiss employer coordinator</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section african-voices">
+        <div class="section-heading">
+          <p class="eyebrow">African candidate voices</p>
+          <h2>Prepared professionals moving with confidence</h2>
+        </div>
+        <div class="voice-carousel" aria-label="African candidate testimonial slideshow">
+          <button class="carousel-button" type="button" id="prevVoice" aria-label="Previous testimonial">‹</button>
+          <div class="voice-track" id="voiceTrack"></div>
+          <button class="carousel-button" type="button" id="nextVoice" aria-label="Next testimonial">›</button>
+        </div>
+        <div class="voice-dots" id="voiceDots" aria-label="Testimonial slide controls"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Horizon Employment Agency</strong>
+        <p>Healthcare and agriculture recruitment for Switzerland.</p>
+      </div>
+      <a class="button primary" href="#application">Submit Application</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
